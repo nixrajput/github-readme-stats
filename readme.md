@@ -33,12 +33,9 @@
   - [Contributing](#contributing)
   - [Contributors](#contributors)
   - [License](#license)
-  - [Support the project](#support-the-project)
   - [Connect](#connect)
 
-Self-hosted service behind the stats and top-languages cards on
-[nixrajput's profile README](https://github.com/nixrajput). The upstream public instance is
-paused, so this runs on our own Vercel deployment and our own Personal Access Token.
+Self-hosted service behind the stats and top-languages cards on [nixrajput's profile README](https://github.com/nixrajput). The upstream public instance is paused, so this runs on our own Vercel deployment and our own Personal Access Token.
 
 **Endpoint:** `https://github-readme-stats.nixrajput.com`
 
@@ -48,8 +45,7 @@ paused, so this runs on our own Vercel deployment and our own Personal Access To
 [![Stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput&show_icons=true)](https://github.com/nixrajput)
 ```
 
-Theme-aware embedding, which is what the profile README uses. The `#gh-dark-mode-only`
-fragment is deprecated and no longer switches images, so use `<picture>`:
+Theme-aware embedding, which is what the profile README uses. The `#gh-dark-mode-only` fragment is deprecated and no longer switches images, so use `<picture>`:
 
 ```html
 <picture>
@@ -60,8 +56,7 @@ fragment is deprecated and no longer switches images, so use `<picture>`:
 
 ## 🩺 Health check
 
-The service exposes its own status, which is the fastest way to tell a broken token from a
-broken deploy:
+The service exposes its own status, which is the fastest way to tell a broken token from a broken deploy:
 
 ```bash
 curl -s https://github-readme-stats.nixrajput.com/api/status/up        # -> true when the PAT is usable
@@ -69,8 +64,7 @@ curl -s https://github-readme-stats.nixrajput.com/api/status/pat-info  # -> per-
 ```
 
 > [!IMPORTANT]
-> An expired PAT renders as a "Something went wrong! Downtime due to GitHub API rate limiting"
-> card, which misreports the cause. Check `pat-info` before assuming a rate limit.
+> An expired PAT renders as a "Something went wrong! Downtime due to GitHub API rate limiting" card, which misreports the cause. Check `pat-info` before assuming a rate limit.
 
 # GitHub Stats Card
 
@@ -805,12 +799,9 @@ Deployed to Vercel from this repo's `master` branch. Node serverless functions u
 
 ### Personal Access Token
 
-Create a classic token at <https://github.com/settings/tokens/new>. **No scopes are required**
-for public data. Set a long expiry: token expiry, not rate limiting, is the usual cause of
-these cards going dark.
+Create a classic token at <https://github.com/settings/tokens/new>. **No scopes are required** for public data. Set a long expiry: token expiry, not rate limiting, is the usual cause of these cards going dark.
 
-Set it as `PAT_1` in the Vercel project's environment variables, then redeploy and confirm
-`/api/status/up` returns `true`.
+Set it as `PAT_1` in the Vercel project's environment variables, then redeploy and confirm `/api/status/up` returns `true`.
 
 ### Available environment variables
 
@@ -886,29 +877,7 @@ Thanks to everyone who has contributed to github-readme-stats.
 
 Licensed under the **MIT** license - see [LICENSE](LICENSE).
 
-Derived from [anuraghazra/github-readme-stats](https://github.com/anuraghazra/github-readme-stats) by Anurag Hazra, used under the MIT License. The original
-copyright notice is retained in [LICENSE](LICENSE). This repository is an independent
-deployment and is not affiliated with or endorsed by the original author.
-
-## Support the project
-
-<div align="center">
-
-github-readme-stats is MIT licensed and free to use, always. If it earns a place on your profile, sponsorship is welcome.
-
-<br />
-
-<a href="https://github.com/sponsors/nixrajput">
-  <img src="https://img.shields.io/badge/Sponsor_on_GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" />
-</a>
-<a href="https://ko-fi.com/nixrajput">
-  <img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi" />
-</a>
-<a href="https://www.buymeacoffee.com/nixrajput">
-  <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" />
-</a>
-
-</div>
+Derived from [anuraghazra/github-readme-stats](https://github.com/anuraghazra/github-readme-stats) by Anurag Hazra, used under the MIT License. The original copyright notice is retained in [LICENSE](LICENSE). This repository is an independent deployment and is not affiliated with or endorsed by the original author.
 
 ## Connect
 
