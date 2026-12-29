@@ -141,6 +141,40 @@ describe("FetchTopLanguages", () => {
     });
   });
 
+  it("should count repositories per language when languages alternate", async () => {
+    const names = [
+      "javascript",
+      "HTML",
+      "javascript",
+      "CSS",
+      "javascript",
+      "CSS",
+    ];
+    mock.onPost("https://api.github.com/graphql").reply(200, {
+      data: {
+        user: {
+          repositories: {
+            nodes: names.map((name, i) => ({
+              name: `test-repo-${i + 1}`,
+              languages: {
+                edges: [{ size: 100, node: { color: "#0f0", name } }],
+              },
+            })),
+          },
+        },
+      },
+    });
+
+    let repo = await fetchTopLanguages("anuraghazra", [], 0, 1);
+    expect(Object.values(repo).map(({ name, count }) => [name, count])).toEqual(
+      [
+        ["javascript", 3],
+        ["CSS", 2],
+        ["HTML", 1],
+      ],
+    );
+  });
+
   it("should throw specific error when user not found", async () => {
     mock.onPost("https://api.github.com/graphql").reply(200, error);
 
