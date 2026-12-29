@@ -3,7 +3,7 @@
 We love your input! We want to make contributing to this project as easy and transparent as possible, whether it's:
 
 -   Reporting [an issue](https://github.com/nixrajput/github-readme-stats/issues/new?assignees=&labels=bug&template=bug_report.yml).
--   [Discussing](https://github.com/nixrajput/github-readme-stats/discussions) the current state of the code.
+-   Asking [questions](https://github.com/nixrajput/github-readme-stats/issues) about the current state of the code.
 -   Submitting [a fix](https://github.com/nixrajput/github-readme-stats/compare).
 -   Proposing [new features](https://github.com/nixrajput/github-readme-stats/issues/new?assignees=&labels=enhancement&template=feature_request.yml).
 -   Becoming a maintainer.

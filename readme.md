@@ -79,7 +79,7 @@ Change the `?username=` value to your GitHub username.
 <table><tr><td>
 ⚠️<b>Warning</b>
 
-By default, the stats card only shows statistics like stars, commits, and pull requests from public repositories. To show private statistics on the stats card, you should [deploy your own instance](#deploy-on-your-own) using your own GitHub API token.
+By default, the stats card only shows statistics like stars, commits, and pull requests from public repositories. To show private statistics on the stats card, you should [deploy your own instance](#-deployment) using your own GitHub API token.
 </td></tr></table>
 
 <table><tr><td>
@@ -253,7 +253,7 @@ You can customize the appearance of all your cards however you wish with URL par
 <table><tr><td>
 ⚠️<b>Warning</b>
 
-We use caching to decrease the load on our servers (see <https://github.com/anuraghazra/github-readme-stats/issues/1471#issuecomment-1271551425>). Our cards have the following default cache hours: stats card - 24 hours, top languages card - 144 hours (6 days), pin card - 240 hours (10 days), gist card - 48 hours (2 days), and wakatime card - 24 hours. If you want the data on your cards to be updated more often you can [deploy your own instance](#deploy-on-your-own) and set [environment variable](#available-environment-variables) `CACHE_SECONDS` to a value of your choosing.
+We use caching to decrease the load on our servers (see <https://github.com/anuraghazra/github-readme-stats/issues/1471#issuecomment-1271551425>). Our cards have the following default cache hours: stats card - 24 hours, top languages card - 144 hours (6 days), pin card - 240 hours (10 days), gist card - 48 hours (2 days), and wakatime card - 24 hours. If you want the data on your cards to be updated more often you can [deploy your own instance](#-deployment) and set [environment variable](#available-environment-variables) `CACHE_SECONDS` to a value of your choosing.
 </td></tr></table>
 
 ##### Gradient in bg\_color
@@ -439,7 +439,7 @@ The top languages card shows a GitHub user's most frequently used languages.
 <table><tr><td>
 ⚠️<b>Warning</b>
 
-By default, the language card shows language results only from public repositories. To include languages used in private repositories, you should [deploy your own instance](#deploy-on-your-own) using your own GitHub API token.
+By default, the language card shows language results only from public repositories. To include languages used in private repositories, you should [deploy your own instance](#-deployment) using your own GitHub API token.
 </td></tr></table>
 
 <table><tr><td>
@@ -863,7 +863,7 @@ npx vercel dev        # serve the API locally
 
 ## Contributing
 
-Contributions are welcome. Fork, branch, and open a PR. Bugs and ideas go to [Issues][issues]; questions to [Discussions][discussions].
+Contributions are welcome. Fork, branch, and open a PR. Bugs, ideas and questions go to [Issues][issues].
 
 ## Contributors
 
@@ -896,7 +896,5 @@ Derived from [anuraghazra/github-readme-stats](https://github.com/anuraghazra/gi
 
 [repo]: https://github.com/nixrajput/github-readme-stats
 [issues]: https://github.com/nixrajput/github-readme-stats/issues
-[pulls]: https://github.com/nixrajput/github-readme-stats/pulls
-[discussions]: https://github.com/nixrajput/github-readme-stats/discussions
-[contributors]: https://github.com/nixrajput/github-readme-stats/graphs/contributors
+[pulls]: https://github.com/nixrajput/github-readme-stats/pulls[contributors]: https://github.com/nixrajput/github-readme-stats/graphs/contributors
 [license]: https://github.com/nixrajput/github-readme-stats/blob/master/LICENSE
