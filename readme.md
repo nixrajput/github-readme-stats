@@ -896,5 +896,6 @@ Derived from [anuraghazra/github-readme-stats](https://github.com/anuraghazra/gi
 
 [repo]: https://github.com/nixrajput/github-readme-stats
 [issues]: https://github.com/nixrajput/github-readme-stats/issues
-[pulls]: https://github.com/nixrajput/github-readme-stats/pulls[contributors]: https://github.com/nixrajput/github-readme-stats/graphs/contributors
+[pulls]: https://github.com/nixrajput/github-readme-stats/pulls
+[contributors]: https://github.com/nixrajput/github-readme-stats/graphs/contributors
 [license]: https://github.com/nixrajput/github-readme-stats/blob/master/LICENSE

@@ -71,7 +71,7 @@ We use GitHub issues to track public bugs. Report a bug by [opening a new issue]
 
 > **Ans:**
 >
-> -   docs: <https://github.com/nixrajput/github-readme-stats/#deploy-on-your-own-vercel-instance>
+> -   docs: <https://github.com/nixrajput/github-readme-stats#-deployment>
 > -   YT tutorial by codeSTACKr: <https://www.youtube.com/watch?v=n6d4KHSKqGk&feature=youtu.be&t=107>
 
 **Q:** Language Card is incorrect
