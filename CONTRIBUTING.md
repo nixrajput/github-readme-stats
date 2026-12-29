@@ -76,11 +76,7 @@ We use GitHub issues to track public bugs. Report a bug by [opening a new issue]
 
 **Q:** Language Card is incorrect
 
-> **Ans:** Please read all the related issues/comments before opening any issues regarding language card stats:
->
-> -   <https://github.com/anuraghazra/github-readme-stats/issues/136#issuecomment-665164174>
->
-> -   <https://github.com/anuraghazra/github-readme-stats/issues/136#issuecomment-665172181>
+> **Ans:** The card counts the bytes of each language in your own repositories that are not forks. It reads up to 100 repositories and the 10 largest languages of each one. It does not check who wrote the code, and it does not count your work in repositories of other users. See [Top Languages Card](./readme.md#top-languages-card).
 
 **Q:** How to count private stats?
 

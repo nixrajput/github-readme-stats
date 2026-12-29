@@ -7,7 +7,7 @@ With inbuilt themes, you can customize the look of the card without doing any ma
 Use `?theme=THEME_NAME` parameter like so:
 
 ```md
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput&theme=dark&show_icons=true)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput&theme=dark&show_icons=true)
 ```
 
 ## Stats
