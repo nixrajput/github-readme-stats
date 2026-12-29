@@ -78,9 +78,9 @@ We use GitHub issues to track public bugs. Report a bug by [opening a new issue]
 
 > **Ans:** Please read all the related issues/comments before opening any issues regarding language card stats:
 >
-> -   <https://github.com/nixrajput/github-readme-stats/issues/136#issuecomment-665164174>
+> -   <https://github.com/anuraghazra/github-readme-stats/issues/136#issuecomment-665164174>
 >
-> -   <https://github.com/nixrajput/github-readme-stats/issues/136#issuecomment-665172181>
+> -   <https://github.com/anuraghazra/github-readme-stats/issues/136#issuecomment-665172181>
 
 **Q:** How to count private stats?
 

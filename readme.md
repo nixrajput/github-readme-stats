@@ -138,7 +138,7 @@ Use `&theme=THEME_NAME` parameter like so :
 
 GitHub Readme Stats comes with several built-in themes (e.g. `dark`, `radical`, `merko`, `gruvbox`, `tokyonight`, `onedark`, `cobalt`, `synthwave`, `highcontrast`, `dracula`).
 
-<img src="https://res.cloudinary.com/nixrajput/image/upload/v1595174536/grs-themes_l4ynja.png" alt="GitHub Readme Stats Themes" width="600px"/>
+<img src="https://res.cloudinary.com/anuraghazra/image/upload/v1595174536/grs-themes_l4ynja.png" alt="GitHub Readme Stats Themes" width="600px"/>
 
 You can look at a preview for [all available themes](themes/README.md) or checkout the [theme config file](themes/index.js). Please note that we paused the addition of new themes to decrease maintenance efforts; all pull requests related to new themes will be closed.
 
@@ -253,7 +253,7 @@ You can customize the appearance of all your cards however you wish with URL par
 <table><tr><td>
 ⚠️<b>Warning</b>
 
-We use caching to decrease the load on our servers (see <https://github.com/nixrajput/github-readme-stats/issues/1471#issuecomment-1271551425>). Our cards have the following default cache hours: stats card - 24 hours, top languages card - 144 hours (6 days), pin card - 240 hours (10 days), gist card - 48 hours (2 days), and wakatime card - 24 hours. If you want the data on your cards to be updated more often you can [deploy your own instance](#deploy-on-your-own) and set [environment variable](#available-environment-variables) `CACHE_SECONDS` to a value of your choosing.
+We use caching to decrease the load on our servers (see <https://github.com/anuraghazra/github-readme-stats/issues/1471#issuecomment-1271551425>). Our cards have the following default cache hours: stats card - 24 hours, top languages card - 144 hours (6 days), pin card - 240 hours (10 days), gist card - 48 hours (2 days), and wakatime card - 24 hours. If you want the data on your cards to be updated more often you can [deploy your own instance](#deploy-on-your-own) and set [environment variable](#available-environment-variables) `CACHE_SECONDS` to a value of your choosing.
 </td></tr></table>
 
 ##### Gradient in bg\_color
@@ -457,7 +457,7 @@ This card shows language usage only inside your own non-forked repositories, not
 <table><tr><td>
 ⚠️<b>Warning</b>
 
-Currently this card shows data only about first 100 repositories. This is because GitHub API limitations which cause downtimes of public instances (see [#1471](https://github.com/nixrajput/github-readme-stats/issues/1471)). In future this behavior will be improved by releasing GitHub action or providing environment variables for user's own instances.
+Currently this card shows data only about first 100 repositories. This is because GitHub API limitations which cause downtimes of public instances (see [#1471](https://github.com/anuraghazra/github-readme-stats/issues/1471)). In future this behavior will be improved by releasing GitHub action or providing environment variables for user's own instances.
 </td></tr></table>
 
 ### Usage
@@ -503,7 +503,7 @@ We use the following algorithm to calculate the languages percentages on the lan
 ranking_index = (byte_count ^ size_weight) * (repo_count ^ count_weight)
 ```
 
-By default, only the byte count is used for determining the languages percentages shown on the language card (i.e. `size_weight=1` and `count_weight=0`). You can, however, use the `&size_weight=` and `&count_weight=` options to weight the language usage calculation. The values must be positive real numbers. [More details about the algorithm can be found here](https://github.com/nixrajput/github-readme-stats/issues/1600#issuecomment-1046056305).
+By default, only the byte count is used for determining the languages percentages shown on the language card (i.e. `size_weight=1` and `count_weight=0`). You can, however, use the `&size_weight=` and `&count_weight=` options to weight the language usage calculation. The values must be positive real numbers. [More details about the algorithm can be found here](https://github.com/anuraghazra/github-readme-stats/issues/1600#issuecomment-1046056305).
 
 *   `&size_weight=1&count_weight=0` - *(default)* Orders by byte count.
 *   `&size_weight=0.5&count_weight=0.5` - *(recommended)* Uses both byte and repo count for ranking
@@ -753,7 +753,7 @@ By default, GitHub does not lay out the cards side by side. To do that, you can 
 <a href="https://github.com/nixrajput/github-readme-stats">
   <img height=200 align="center" src="https://github-readme-stats.nixrajput.com/api?username=nixrajput" />
 </a>
-<a href="https://github.com/nixrajput/convoychat">
+<a href="https://github.com/nixrajput/get_time_ago">
   <img height=200 align="center" src="https://github-readme-stats.nixrajput.com/api/top-langs?username=nixrajput&layout=compact&langs_count=8&card_width=320" />
 </a>
 ```
@@ -764,7 +764,7 @@ By default, GitHub does not lay out the cards side by side. To do that, you can 
 <a href="https://github.com/nixrajput/github-readme-stats">
   <img height=200 align="center" src="https://github-readme-stats.nixrajput.com/api?username=nixrajput" />
 </a>
-<a href="https://github.com/nixrajput/convoychat">
+<a href="https://github.com/nixrajput/get_time_ago">
   <img height=200 align="center" src="https://github-readme-stats.nixrajput.com/api/top-langs?username=nixrajput&layout=compact&langs_count=8&card_width=320" />
 </a>
 
@@ -776,8 +776,8 @@ By default, GitHub does not lay out the cards side by side. To do that, you can 
 <a href="https://github.com/nixrajput/github-readme-stats">
   <img align="center" src="https://github-readme-stats.nixrajput.com/api/pin/?username=nixrajput&repo=github-readme-stats" />
 </a>
-<a href="https://github.com/nixrajput/convoychat">
-  <img align="center" src="https://github-readme-stats.nixrajput.com/api/pin/?username=nixrajput&repo=convoychat" />
+<a href="https://github.com/nixrajput/get_time_ago">
+  <img align="center" src="https://github-readme-stats.nixrajput.com/api/pin/?username=nixrajput&repo=get_time_ago" />
 </a>
 ```
 
@@ -787,8 +787,8 @@ By default, GitHub does not lay out the cards side by side. To do that, you can 
 <a href="https://github.com/nixrajput/github-readme-stats">
   <img align="center" src="https://github-readme-stats.nixrajput.com/api/pin/?username=nixrajput&repo=github-readme-stats" />
 </a>
-<a href="https://github.com/nixrajput/convoychat">
-  <img align="center" src="https://github-readme-stats.nixrajput.com/api/pin/?username=nixrajput&repo=convoychat" />
+<a href="https://github.com/nixrajput/get_time_ago">
+  <img align="center" src="https://github-readme-stats.nixrajput.com/api/pin/?username=nixrajput&repo=get_time_ago" />
 </a>
 
 </details>
