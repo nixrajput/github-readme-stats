@@ -3,7 +3,7 @@
 We love your input! We want to make contributing to this project as easy and transparent as possible, whether it's:
 
 -   Reporting [an issue](https://github.com/nixrajput/github-readme-stats/issues/new?assignees=&labels=bug&template=bug_report.yml).
--   [Discussing](https://github.com/nixrajput/github-readme-stats/discussions) the current state of the code.
+-   Asking [questions](https://github.com/nixrajput/github-readme-stats/issues) about the current state of the code.
 -   Submitting [a fix](https://github.com/nixrajput/github-readme-stats/compare).
 -   Proposing [new features](https://github.com/nixrajput/github-readme-stats/issues/new?assignees=&labels=enhancement&template=feature_request.yml).
 -   Becoming a maintainer.
@@ -71,16 +71,16 @@ We use GitHub issues to track public bugs. Report a bug by [opening a new issue]
 
 > **Ans:**
 >
-> -   docs: <https://github.com/nixrajput/github-readme-stats/#deploy-on-your-own-vercel-instance>
+> -   docs: <https://github.com/nixrajput/github-readme-stats#-deployment>
 > -   YT tutorial by codeSTACKr: <https://www.youtube.com/watch?v=n6d4KHSKqGk&feature=youtu.be&t=107>
 
 **Q:** Language Card is incorrect
 
 > **Ans:** Please read all the related issues/comments before opening any issues regarding language card stats:
 >
-> -   <https://github.com/nixrajput/github-readme-stats/issues/136#issuecomment-665164174>
+> -   <https://github.com/anuraghazra/github-readme-stats/issues/136#issuecomment-665164174>
 >
-> -   <https://github.com/nixrajput/github-readme-stats/issues/136#issuecomment-665172181>
+> -   <https://github.com/anuraghazra/github-readme-stats/issues/136#issuecomment-665172181>
 
 **Q:** How to count private stats?
 
