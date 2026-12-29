@@ -73,7 +73,7 @@ Copy and paste this into your markdown, and that's it. Simple!
 Change the `?username=` value to your GitHub username.
 
 ```md
-[![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput)](https://github.com/nixrajput/github-readme-stats)
+[![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput)](https://github.com/nixrajput/github-readme-stats)
 ```
 
 <table><tr><td>
@@ -95,7 +95,7 @@ You can pass a query parameter `&hide=` to hide any specific stats with comma-se
 > Options: `&hide=stars,commits,prs,issues,contribs`
 
 ```md
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput&hide=contribs,prs)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput&hide=contribs,prs)
 ```
 
 ### Showing additional individual stats
@@ -105,7 +105,7 @@ You can pass a query parameter `&show=` to show any specific additional stats wi
 > Options: `&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage`
 
 ```md
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)
 ```
 
 ### Showing icons
@@ -113,7 +113,7 @@ You can pass a query parameter `&show=` to show any specific additional stats wi
 To enable icons, you can pass `&show_icons=true` in the query param, like so:
 
 ```md
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput&show_icons=true)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput&show_icons=true)
 ```
 
 ### Showing commits count for specified year
@@ -121,7 +121,7 @@ To enable icons, you can pass `&show_icons=true` in the query param, like so:
 You can specify a year and fetch only the commits that were made in that year by passing `&commits_year=YYYY` to the parameter.
 
 ```md
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput&commits_year=2020)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput&commits_year=2020)
 ```
 
 ### Themes
@@ -131,21 +131,24 @@ With inbuilt themes, you can customize the look of the card without doing any [m
 Use `&theme=THEME_NAME` parameter like so :
 
 ```md
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput&show_icons=true&theme=radical)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput&show_icons=true&theme=radical)
 ```
 
 #### All inbuilt themes
 
 GitHub Readme Stats comes with several built-in themes (e.g. `dark`, `radical`, `merko`, `gruvbox`, `tokyonight`, `onedark`, `cobalt`, `synthwave`, `highcontrast`, `dracula`).
 
-<img src="https://res.cloudinary.com/anuraghazra/image/upload/v1595174536/grs-themes_l4ynja.png" alt="GitHub Readme Stats Themes" width="600px"/>
+<img src="https://github-readme-stats.nixrajput.com/api?username=nixrajput&show_icons=true&theme=dark" alt="Stats card with the dark theme" width="300px"/>
+<img src="https://github-readme-stats.nixrajput.com/api?username=nixrajput&show_icons=true&theme=radical" alt="Stats card with the radical theme" width="300px"/>
+<img src="https://github-readme-stats.nixrajput.com/api?username=nixrajput&show_icons=true&theme=tokyonight" alt="Stats card with the tokyonight theme" width="300px"/>
+<img src="https://github-readme-stats.nixrajput.com/api?username=nixrajput&show_icons=true&theme=gruvbox" alt="Stats card with the gruvbox theme" width="300px"/>
 
 You can look at a preview for [all available themes](themes/README.md) or checkout the [theme config file](themes/index.js). Please note that we paused the addition of new themes to decrease maintenance efforts; all pull requests related to new themes will be closed.
 
 #### Responsive Card Theme
 
-[![Anurag's GitHub stats-Dark](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&show_icons=true\&theme=dark#gh-dark-mode-only)](https://github.com/nixrajput/github-readme-stats#responsive-card-theme#gh-dark-mode-only)
-[![Anurag's GitHub stats-Light](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&show_icons=true\&theme=default#gh-light-mode-only)](https://github.com/nixrajput/github-readme-stats#responsive-card-theme#gh-light-mode-only)
+[![Nikhil's GitHub stats-Dark](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&show_icons=true\&theme=dark#gh-dark-mode-only)](https://github.com/nixrajput/github-readme-stats#responsive-card-theme#gh-dark-mode-only)
+[![Nikhil's GitHub stats-Light](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&show_icons=true\&theme=default#gh-light-mode-only)](https://github.com/nixrajput/github-readme-stats#responsive-card-theme#gh-light-mode-only)
 
 Since GitHub will re-upload the cards and serve them from their [CDN](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-anonymized-urls), we can not infer the browser/GitHub theme on the server side. There are, however, four methods you can use to create dynamics themes on the client side.
 
@@ -154,13 +157,13 @@ Since GitHub will re-upload the cards and serve them from their [CDN](https://do
 We have included a `transparent` theme that has a transparent background. This theme is optimized to look good on GitHub's dark and light default themes. You can enable this theme using the `&theme=transparent` parameter like so:
 
 ```md
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput&show_icons=true&theme=transparent)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput&show_icons=true&theme=transparent)
 ```
 
 <details>
 <summary>:eyes: Show example</summary>
 
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&show_icons=true\&theme=transparent)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&show_icons=true\&theme=transparent)
 
 </details>
 
@@ -169,13 +172,13 @@ We have included a `transparent` theme that has a transparent background. This t
 You can use the `bg_color` parameter to make any of [the available themes](themes/README.md) transparent. This is done by setting the `bg_color` to a color with a transparent alpha channel (i.e. `bg_color=00000000`):
 
 ```md
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput&show_icons=true&bg_color=00000000)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput&show_icons=true&bg_color=00000000)
 ```
 
 <details>
 <summary>:eyes: Show example</summary>
 
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&show_icons=true\&bg_color=00000000)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&show_icons=true\&bg_color=00000000)
 
 </details>
 
@@ -184,15 +187,15 @@ You can use the `bg_color` parameter to make any of [the available themes](theme
 You can use [GitHub's theme context](https://github.blog/changelog/2021-11-24-specify-theme-context-for-images-in-markdown/) tags to switch the theme based on the user GitHub theme automatically. This is done by appending `#gh-dark-mode-only` or `#gh-light-mode-only` to the end of an image URL. This tag will define whether the image specified in the markdown is only shown to viewers using a light or a dark GitHub theme:
 
 ```md
-[![Anurag's GitHub stats-Dark](https://github-readme-stats.nixrajput.com/api?username=nixrajput&show_icons=true&theme=dark#gh-dark-mode-only)](https://github.com/nixrajput/github-readme-stats#gh-dark-mode-only)
-[![Anurag's GitHub stats-Light](https://github-readme-stats.nixrajput.com/api?username=nixrajput&show_icons=true&theme=default#gh-light-mode-only)](https://github.com/nixrajput/github-readme-stats#gh-light-mode-only)
+[![Nikhil's GitHub stats-Dark](https://github-readme-stats.nixrajput.com/api?username=nixrajput&show_icons=true&theme=dark#gh-dark-mode-only)](https://github.com/nixrajput/github-readme-stats#gh-dark-mode-only)
+[![Nikhil's GitHub stats-Light](https://github-readme-stats.nixrajput.com/api?username=nixrajput&show_icons=true&theme=default#gh-light-mode-only)](https://github.com/nixrajput/github-readme-stats#gh-light-mode-only)
 ```
 
 <details>
 <summary>:eyes: Show example</summary>
 
-[![Anurag's GitHub stats-Dark](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&show_icons=true\&theme=dark#gh-dark-mode-only)](https://github.com/nixrajput/github-readme-stats#gh-dark-mode-only)
-[![Anurag's GitHub stats-Light](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&show_icons=true\&theme=default#gh-light-mode-only)](https://github.com/nixrajput/github-readme-stats#gh-light-mode-only)
+[![Nikhil's GitHub stats-Dark](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&show_icons=true\&theme=dark#gh-dark-mode-only)](https://github.com/nixrajput/github-readme-stats#gh-dark-mode-only)
+[![Nikhil's GitHub stats-Light](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&show_icons=true\&theme=default#gh-light-mode-only)](https://github.com/nixrajput/github-readme-stats#gh-light-mode-only)
 
 </details>
 
@@ -253,7 +256,7 @@ You can customize the appearance of all your cards however you wish with URL par
 <table><tr><td>
 ⚠️<b>Warning</b>
 
-We use caching to decrease the load on our servers (see <https://github.com/anuraghazra/github-readme-stats/issues/1471#issuecomment-1271551425>). Our cards have the following default cache hours: stats card - 24 hours, top languages card - 144 hours (6 days), pin card - 240 hours (10 days), gist card - 48 hours (2 days), and wakatime card - 24 hours. If you want the data on your cards to be updated more often you can [deploy your own instance](#-deployment) and set [environment variable](#available-environment-variables) `CACHE_SECONDS` to a value of your choosing.
+We use caching to make fewer requests to the GitHub API, which limits the requests of each token. Our cards have the following default cache hours: stats card - 24 hours, top languages card - 144 hours (6 days), pin card - 240 hours (10 days), gist card - 48 hours (2 days), and wakatime card - 24 hours. If you want the data on your cards to be updated more often you can [deploy your own instance](#-deployment) and set [environment variable](#available-environment-variables) `CACHE_SECONDS` to a value of your choosing.
 </td></tr></table>
 
 ##### Gradient in bg\_color
@@ -358,7 +361,7 @@ If we don't support your language, please consider contributing! You can find mo
 <table><tr><td>
 ⚠️<b>Warning</b>
 
-Custom title should be URI-escaped, as specified in [Percent Encoding](https://en.wikipedia.org/wiki/Percent-encoding) (i.e: `Anurag's GitHub Stats` should become `Anurag%27s%20GitHub%20Stats`). You can use [urlencoder.org](https://www.urlencoder.org/) to help you do this automatically.
+Custom title should be URI-escaped, as specified in [Percent Encoding](https://en.wikipedia.org/wiki/Percent-encoding) (i.e: `Nikhil's GitHub Stats` should become `Nikhil%27s%20GitHub%20Stats`). You can use [urlencoder.org](https://www.urlencoder.org/) to help you do this automatically.
 </td></tr></table>
 
 <table><tr><td>
@@ -457,7 +460,7 @@ This card shows language usage only inside your own non-forked repositories, not
 <table><tr><td>
 ⚠️<b>Warning</b>
 
-Currently this card shows data only about first 100 repositories. This is because GitHub API limitations which cause downtimes of public instances (see [#1471](https://github.com/anuraghazra/github-readme-stats/issues/1471)). In future this behavior will be improved by releasing GitHub action or providing environment variables for user's own instances.
+Currently this card shows data only about first 100 repositories. This is because the card asks the GitHub API for one page of up to 100 repositories and does not load the next pages. In future this behavior will be improved by releasing GitHub action or providing environment variables for user's own instances.
 </td></tr></table>
 
 ### Usage
@@ -503,7 +506,7 @@ We use the following algorithm to calculate the languages percentages on the lan
 ranking_index = (byte_count ^ size_weight) * (repo_count ^ count_weight)
 ```
 
-By default, only the byte count is used for determining the languages percentages shown on the language card (i.e. `size_weight=1` and `count_weight=0`). You can, however, use the `&size_weight=` and `&count_weight=` options to weight the language usage calculation. The values must be positive real numbers. [More details about the algorithm can be found here](https://github.com/anuraghazra/github-readme-stats/issues/1600#issuecomment-1046056305).
+By default, only the byte count is used for determining the languages percentages shown on the language card (i.e. `size_weight=1` and `count_weight=0`). You can, however, use the `&size_weight=` and `&count_weight=` options to weight the language usage calculation. The values must be positive real numbers. A higher `size_weight` gives more importance to the number of bytes. A higher `count_weight` gives more importance to the number of repositories that use the language.
 
 *   `&size_weight=1&count_weight=0` - *(default)* Orders by byte count.
 *   `&size_weight=0.5&count_weight=0.5` - *(recommended)* Uses both byte and repo count for ranking
@@ -673,53 +676,53 @@ Custom title should be URI-escaped, as specified in [Percent Encoding](https://e
 
 *   Default
 
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput)
 
 *   Hiding specific stats
 
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&hide=contribs,issues)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&hide=contribs,issues)
 
 *   Showing additional stats
 
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&show_icons=true\&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&show_icons=true\&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)
 
 *   Showing icons
 
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&hide=issues\&show_icons=true)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&hide=issues\&show_icons=true)
 
 *   Shows GitHub logo instead rank level
 
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&rank_icon=github)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&rank_icon=github)
 
 *   Shows user rank percentile instead of rank level
 
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&rank_icon=percentile)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&rank_icon=percentile)
 
 *   Customize Border Color
 
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&border_color=2e4058)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&border_color=2e4058)
 
 *   Include All Commits
 
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&include_all_commits=true)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&include_all_commits=true)
 
 *   Themes
 
 Choose from any of the [default themes](#themes)
 
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&show_icons=true\&theme=radical)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&show_icons=true\&theme=radical)
 
 *   Gradient
 
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&bg_color=30,e96443,904e95\&title_color=fff\&text_color=fff)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api?username=nixrajput\&bg_color=30,e96443,904e95\&title_color=fff\&text_color=fff)
 
 *   Customizing stats card
 
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api/?username=nixrajput\&show_icons=true\&title_color=fff\&icon_color=79ff97\&text_color=9f9f9f\&bg_color=151515)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api/?username=nixrajput\&show_icons=true\&title_color=fff\&icon_color=79ff97\&text_color=9f9f9f\&bg_color=151515)
 
 *   Setting card locale
 
-![Anurag's GitHub stats](https://github-readme-stats.nixrajput.com/api/?username=nixrajput\&locale=es)
+![Nikhil's GitHub stats](https://github-readme-stats.nixrajput.com/api/?username=nixrajput\&locale=es)
 
 *   Customizing repo card
 
