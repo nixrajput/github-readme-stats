@@ -75,7 +75,7 @@
     "node": "26.x"
   },
   "overrides": {
-    "glob": "14.0.9",
+    "glob": "15.0.14",
     "jest-environment-jsdom": {
       "parse5": "8.1.1"
     },
