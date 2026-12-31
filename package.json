@@ -80,7 +80,7 @@
       "parse5": "8.1.1"
     },
     "test-exclude": {
-      "minimatch": "11.0.19"
+      "minimatch": "11.0.31"
     }
   }
 }
